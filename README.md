@@ -1,6 +1,10 @@
 # Older adults' intentions to adopt a Mobility-as-a-Service application
 
-This repository contains the R analysis used to examine older adults' behavioural intentions to adopt a Mobility-as-a-Service (MaaS) mobile application. The study applies an integrated Technology Acceptance Model and Diffusion of Innovation Theory framework.
+This repository contains the dataset and R script used in following study:
+
+Sodha, K. S., Ahmad, M. M., Dewhurst, R., Tiwari, S., Ali, Y., & Chow, V. (2027). Understanding older adults’ intentions to adopt mobility-as-a-service mobile applications: implications for inclusive and accessible urban transport. Journal of Transport & Health, 52, 102460.
+
+https://doi.org/10.1016/j.jth.2026.102460
 
 ## Repository files
 
@@ -67,6 +71,9 @@ The script runs the following analyses in sequence:
 ## Reproducibility settings
 
 The analysis uses random seed `123`. HTMT2 confidence intervals use 5,000 bootstrap draws and a 95% two-sided percentile interval. Structural inference uses 10,000 bootstrap draws. PLSpredict uses 10 cross-validation folds and one repetition. MICOM uses 5,000 resamples. The script saves R session information in `results/session_info.txt`.
+
+## Citation
+If you use or adapt these scripts in your research, please cite the associated article using the DOI above.
 
 ## Software
 
